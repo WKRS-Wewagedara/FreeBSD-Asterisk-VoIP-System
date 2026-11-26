@@ -137,7 +137,7 @@ The system was designed for educational purposes and is not intended as a produc
 
 The complete project report includes practical implementations, network configurations, testing results, troubleshooting experiences and laboratory screenshots.
 
-View Full Project Report (PDF):(VOIP(2).pdf)
+View Full Project Report (PDF):VOIP(2).pdf
 
 ## References
 
