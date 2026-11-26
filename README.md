@@ -133,6 +133,12 @@ This repository documents an academic networking project covering ten practical 
 
 The system was designed for educational purposes and is not intended as a production-ready deployment.
 
+## Project Documentation
+
+The complete project report includes practical implementations, network configurations, testing results, troubleshooting experiences and laboratory screenshots.
+
+View Full Project Report (PDF):(VOIP(2).pdf)
+
 ## References
 
 - FreeBSD Handbook:(https://docs.freebsd.org/en/books/handbook/)
